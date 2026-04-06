@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "16376046941",
+    "project_id": "my-dahab-cfacf",
+    "storage_bucket": "my-dahab-cfacf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16376046941:android:b27fd6ef251409705274b4",
+        "android_client_info": {
+          "package_name": "com.example.my_dahab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABis4xaM4xJp6cm2sVjCfgdjKlAddWgG4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
